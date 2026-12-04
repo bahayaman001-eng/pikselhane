@@ -1,10 +1,26 @@
-"""Make the day's 3 videos.  Usage: python3 gen/make.py 2026-12-05 [--only ball,race,puzzle] [--still]
-Writes videos/<date>_<name>.mp4 and videos/<date>.json, prints the JSON."""
-import sys, os, json, hashlib, time
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ball, race, puzzle
+"""Make the day's 3 videos.
+Usage: python3 gen/make.py 2026-12-05            -> the 3 formats picked for that date
+       python3 gen/make.py 2026-12-05 --only arena,sort   -> just these formats (testing)
+Writes videos/<date>_<name>.mp4 and videos/<date>.json (in posting order with "slot" times), prints the JSON.
 
-FORMATS = [('ball', 'top', ball), ('race', 'yaris', race), ('puzzle', 'bulmaca', puzzle)]
+Daily rotation (12-day cycle, every combination appears):
+  13:00  A: ball | arena
+  18:00  B: race | galton
+  21:00  C: puzzle | sort | loop
+"""
+import sys, os, json, hashlib, time, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ball, race, puzzle, arena, galton, sort, loop
+
+MODS = {'ball': ('top', ball), 'arena': ('arena', arena), 'race': ('yaris', race), 'galton': ('bilye', galton),
+        'puzzle': ('bulmaca', puzzle), 'sort': ('siralama', sort), 'loop': ('dongu', loop)}
+A, B, C = ['ball', 'arena'], ['race', 'galton'], ['puzzle', 'sort', 'loop']
+SLOTS = ['13:00', '18:00', '21:00']
+
+
+def pick(date):
+    d = datetime.date.fromisoformat(date).toordinal()
+    return [A[d % 2], B[(d // 2) % 2], C[d % 3]]
 
 
 def base_seed(date, fmt):
@@ -13,17 +29,14 @@ def base_seed(date, fmt):
 
 def main():
     date = sys.argv[1]
-    only = None
-    if '--only' in sys.argv:
-        only = sys.argv[sys.argv.index('--only') + 1].split(',')
+    fmts = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else pick(date)
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     vdir = os.path.join(root, 'videos'); os.makedirs(vdir, exist_ok=True)
     out = []
-    for fmt, short, mod in FORMATS:
-        if only and fmt not in only:
-            continue
+    for slot, fmt in zip(SLOTS, fmts):
+        short, mod = MODS[fmt]
         s0 = base_seed(date, fmt); meta = None
-        for k in range(60):
+        for k in range(80):
             meta = mod.good(s0 + k)
             if meta:
                 break
@@ -31,7 +44,7 @@ def main():
             raise SystemExit(f'no good seed for {fmt}')
         path = os.path.join(vdir, f'{date}_{short}.mp4')
         t = time.time(); dur = mod.render(meta['seed'], path)
-        meta.update(file=f'videos/{date}_{short}.mp4', duration_seconds=round(dur, 1), render_seconds=round(time.time() - t))
+        meta.update(slot=slot, file=f'videos/{date}_{short}.mp4', duration_seconds=round(dur, 1), render_seconds=round(time.time() - t))
         out.append(meta)
         print(json.dumps(meta, ensure_ascii=False), flush=True)
     with open(os.path.join(vdir, f'{date}.json'), 'w') as f:

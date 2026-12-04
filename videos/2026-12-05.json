@@ -1,0 +1,45 @@
+[
+ {
+  "format": "ball",
+  "seed": 63452918,
+  "rings": 5,
+  "escape_seconds": 23.1,
+  "bounces": 50,
+  "title_on_screen": "Top çıkabilecek mi?",
+  "file": "videos/2026-12-05_top.mp4",
+  "duration_seconds": 26.1,
+  "render_seconds": 39
+ },
+ {
+  "format": "race",
+  "seed": 125493536,
+  "winner": "YEŞİL",
+  "second": "SARI",
+  "racers": [
+   "MAVİ",
+   "SARI",
+   "MOR",
+   "YEŞİL"
+  ],
+  "win_seconds": 19.2,
+  "margin_seconds": 0.19,
+  "title_on_screen": "Sence kim birinci olur?",
+  "file": "videos/2026-12-05_yaris.mp4",
+  "duration_seconds": 22.4,
+  "render_seconds": 14
+ },
+ {
+  "format": "puzzle",
+  "seed": 125629221,
+  "levels": 3,
+  "grid_sizes": [
+   4,
+   5,
+   6
+  ],
+  "title_on_screen": "Gözlerine güveniyor musun?",
+  "duration_seconds": 24.1,
+  "file": "videos/2026-12-05_bulmaca.mp4",
+  "render_seconds": 10
+ }
+]

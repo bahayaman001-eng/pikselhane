@@ -19,7 +19,7 @@ SLOTS = ['13:00', '18:00', '21:00']
 
 
 def pick(date):
-    d = datetime.date.fromisoformat(date).toordinal()
+    d = datetime.date.fromisoformat(date).toordinal() + 1
     return [A[d % 2], B[(d // 2) % 2], C[d % 3]]
 
 

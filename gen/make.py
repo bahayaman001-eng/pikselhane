@@ -4,9 +4,9 @@ Usage: python3 gen/make.py 2026-12-05            -> the 3 formats picked for tha
 Writes videos/<date>_<name>.mp4 and videos/<date>.json (in posting order with "slot" times), prints the JSON.
 
 Daily rotation (12-day cycle, every combination appears):
-  13:00  A: ball | arena
-  18:00  B: race | galton
-  21:00  C: puzzle | sort | loop
+  12:00  A: ball | arena            (YouTube + Instagram)
+  17:00  B: race | galton            (Instagram only)
+  21:00  C: puzzle | sort | loop     (YouTube + Instagram)
 """
 import sys, os, json, hashlib, time, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,7 +15,9 @@ import ball, race, puzzle, arena, galton, sort, loop
 MODS = {'ball': ('top', ball), 'arena': ('arena', arena), 'race': ('yaris', race), 'galton': ('bilye', galton),
         'puzzle': ('bulmaca', puzzle), 'sort': ('siralama', sort), 'loop': ('dongu', loop)}
 A, B, C = ['ball', 'arena'], ['race', 'galton'], ['puzzle', 'sort', 'loop']
-SLOTS = ['13:00', '18:00', '21:00']
+SLOTS = ['12:00', '17:00', '21:00']
+# Buffer free plan allows 2 YouTube posts per day: the 17:00 video goes to Instagram only.
+YOUTUBE = [True, False, True]
 
 
 def pick(date):
@@ -33,7 +35,7 @@ def main():
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     vdir = os.path.join(root, 'videos'); os.makedirs(vdir, exist_ok=True)
     out = []
-    for slot, fmt in zip(SLOTS, fmts):
+    for slot, yt, fmt in zip(SLOTS, YOUTUBE, fmts):
         short, mod = MODS[fmt]
         s0 = base_seed(date, fmt); meta = None
         for k in range(80):
@@ -44,7 +46,7 @@ def main():
             raise SystemExit(f'no good seed for {fmt}')
         path = os.path.join(vdir, f'{date}_{short}.mp4')
         t = time.time(); dur = mod.render(meta['seed'], path)
-        meta.update(slot=slot, file=f'videos/{date}_{short}.mp4', duration_seconds=round(dur, 1), render_seconds=round(time.time() - t))
+        meta.update(slot=slot, youtube=yt, instagram=True, file=f'videos/{date}_{short}.mp4', duration_seconds=round(dur, 1), render_seconds=round(time.time() - t))
         out.append(meta)
         print(json.dumps(meta, ensure_ascii=False), flush=True)
     with open(os.path.join(vdir, f'{date}.json'), 'w') as f:

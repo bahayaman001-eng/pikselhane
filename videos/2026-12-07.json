@@ -1,0 +1,54 @@
+[
+ {
+  "format": "ball",
+  "seed": 222440028,
+  "rings": 4,
+  "escape_seconds": 14.6,
+  "bounces": 39,
+  "title_on_screen": "Kaç saniyede kaçar?",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-07_top.mp4",
+  "duration_seconds": 17.6,
+  "render_seconds": 27
+ },
+ {
+  "format": "galton",
+  "seed": 161883093,
+  "bins": 7,
+  "beads": 238,
+  "winner_bin": 5,
+  "counts": [
+   9,
+   43,
+   48,
+   27,
+   55,
+   47,
+   9
+  ],
+  "title_on_screen": "Şansına güveniyor musun?",
+  "end_seconds": 21.2,
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-07_bilye.mp4",
+  "duration_seconds": 24.2,
+  "render_seconds": 14
+ },
+ {
+  "format": "loop",
+  "seed": 214709374,
+  "style": "pendulum",
+  "dots": 17,
+  "loop_seconds": 22.0,
+  "title_on_screen": "Sonunda hepsi hizalanıyor",
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-07_dongu.mp4",
+  "duration_seconds": 22.0,
+  "render_seconds": 13
+ }
+]

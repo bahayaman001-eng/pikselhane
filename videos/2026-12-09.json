@@ -1,0 +1,52 @@
+[
+ {
+  "format": "ball",
+  "seed": 257195733,
+  "rings": 3,
+  "escape_seconds": 16.4,
+  "bounces": 53,
+  "title_on_screen": "Kaç saniyede kaçar?",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-09_top.mp4",
+  "duration_seconds": 19.4,
+  "render_seconds": 23
+ },
+ {
+  "format": "race",
+  "seed": 166568056,
+  "winner": "TURUNCU",
+  "second": "YEŞİL",
+  "racers": [
+   "TURUNCU",
+   "YEŞİL",
+   "MAVİ",
+   "MOR"
+  ],
+  "win_seconds": 21.9,
+  "margin_seconds": 0.19,
+  "title_on_screen": "Hangi renk kazanır?",
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-09_yaris.mp4",
+  "duration_seconds": 25.2,
+  "render_seconds": 18
+ },
+ {
+  "format": "sort",
+  "seed": 114336426,
+  "algorithm": "Quick Sort",
+  "bars": 48,
+  "style": "ring",
+  "title_on_screen": "Bu karmaşa düzene giriyor",
+  "ops": 507,
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-09_siralama.mp4",
+  "duration_seconds": 22.5,
+  "render_seconds": 13
+ }
+]

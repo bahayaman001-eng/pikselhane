@@ -1,0 +1,58 @@
+[
+ {
+  "format": "arena",
+  "seed": 174532087,
+  "fighters": [
+   "TURKUAZ",
+   "SARI",
+   "YEŞİL",
+   "KIRMIZI",
+   "MOR"
+  ],
+  "hp": 8,
+  "winner": "SARI",
+  "end_seconds": 29.2,
+  "title_on_screen": "Kim hayatta kalacak?",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-10_arena.mp4",
+  "duration_seconds": 32.2,
+  "render_seconds": 18
+ },
+ {
+  "format": "race",
+  "seed": 58597382,
+  "winner": "MOR",
+  "second": "TURUNCU",
+  "racers": [
+   "TURKUAZ",
+   "YEŞİL",
+   "MOR",
+   "TURUNCU"
+  ],
+  "win_seconds": 23.4,
+  "margin_seconds": 0.36,
+  "title_on_screen": "Hangi renk kazanır?",
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-10_yaris.mp4",
+  "duration_seconds": 26.6,
+  "render_seconds": 17
+ },
+ {
+  "format": "loop",
+  "seed": 56040362,
+  "style": "orbit",
+  "dots": 13,
+  "loop_seconds": 24.0,
+  "title_on_screen": "Kaç kez izledin?",
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-10_dongu.mp4",
+  "duration_seconds": 24.0,
+  "render_seconds": 15
+ }
+]

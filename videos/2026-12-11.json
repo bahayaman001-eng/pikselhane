@@ -1,0 +1,57 @@
+[
+ {
+  "format": "ball",
+  "seed": 61877776,
+  "rings": 3,
+  "escape_seconds": 15.0,
+  "bounces": 34,
+  "title_on_screen": "Kaç saniyede kaçar?",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-11_top.mp4",
+  "duration_seconds": 18.0,
+  "render_seconds": 24
+ },
+ {
+  "format": "galton",
+  "seed": 40217349,
+  "bins": 7,
+  "beads": 277,
+  "winner_bin": 6,
+  "counts": [
+   9,
+   57,
+   34,
+   27,
+   69,
+   72,
+   9
+  ],
+  "title_on_screen": "Şansına güveniyor musun?",
+  "end_seconds": 23.8,
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-11_bilye.mp4",
+  "duration_seconds": 26.8,
+  "render_seconds": 19
+ },
+ {
+  "format": "puzzle",
+  "seed": 19523447,
+  "levels": 3,
+  "grid_sizes": [
+   4,
+   5,
+   6
+  ],
+  "title_on_screen": "Gözlerine güveniyor musun?",
+  "duration_seconds": 24.1,
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-11_bulmaca.mp4",
+  "render_seconds": 15
+ }
+]

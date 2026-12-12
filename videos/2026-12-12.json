@@ -1,0 +1,62 @@
+[
+ {
+  "format": "arena",
+  "seed": 227107925,
+  "fighters": [
+   "YEŞİL",
+   "KIRMIZI",
+   "SARI",
+   "MOR",
+   "TURKUAZ"
+  ],
+  "hp": 6,
+  "winner": "KIRMIZI",
+  "end_seconds": 19.7,
+  "title_on_screen": "Son kalan kazanır!",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-12_arena.mp4",
+  "duration_seconds": 22.7,
+  "render_seconds": 9
+ },
+ {
+  "format": "galton",
+  "seed": 210667855,
+  "bins": 7,
+  "beads": 236,
+  "winner_bin": 2,
+  "counts": [
+   5,
+   55,
+   39,
+   24,
+   51,
+   54,
+   8
+  ],
+  "title_on_screen": "Hangi kutu en çok dolar?",
+  "end_seconds": 24.3,
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-12_bilye.mp4",
+  "duration_seconds": 27.3,
+  "render_seconds": 11
+ },
+ {
+  "format": "sort",
+  "seed": 183448909,
+  "algorithm": "Cocktail Sort",
+  "bars": 36,
+  "style": "ring",
+  "title_on_screen": "Sesi aç, sonuna kadar izle",
+  "ops": 1110,
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-12_siralama.mp4",
+  "duration_seconds": 22.5,
+  "render_seconds": 8
+ }
+]

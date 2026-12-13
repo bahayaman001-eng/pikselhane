@@ -35,6 +35,18 @@ Bu yüzden YouTube'a günde sadece 2 video gider; sahibi böyle istedi.
    - Instagram: `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `text` = kısa, samimi açıklama +
      yorum çağrısı + 6-8 hashtag (`#keşfet #reels #satisfying` gibi).
    - `assets = [{video: {url: <raw link>}}]`.
+   - **YouTube 24 saat kuralı (zorunlu):** Buffer'ın YouTube sınırı takvim günü değil, kayan 24 saattir
+     (son 24 saatte en fazla 2 gönderilmiş paylaşım; `error` durumundakiler sayılmaz). Bu yüzden YouTube
+     paylaşımlarının `dueAt`'ini slot saatine körü körüne koyma:
+     1. `list_posts` ile YouTube kanalının son paylaşımlarını al; `status: sent` olanların `sentAt`'lerini
+        sırala, henüz gitmemiş ama bugün için planlı (`scheduled`) olanları da hesaba kat (tahmini gönderim = `dueAt`).
+     2. Her yeni YouTube paylaşımı için: `dueAt` = max(slot saati, **kendisinden iki önceki** YouTube
+        paylaşımının gönderim zamanı + 24 saat 10 dakika, şu an + 10 dakika). Dakikayı 5'in katına yuvarla (yukarı).
+     3. Önce 12:00 videosunu hesapla, sonra 21:00 videosunu (12:00 videosu "bir önceki" sayılır).
+     4. 21:00 videosu bu hesapla 23:30'u (İstanbul) geçiyorsa o gün YouTube'a 21:00 videosunu gönderme
+        (sadece Instagram), raporda belirt; böylece ertesi gün saatler tekrar 12:00/21:00'e döner.
+     5. Raporda YouTube'un gerçek planlanan saatlerini yaz. Instagram bu kuraldan etkilenmez, slot saatinde kalır.
+     Bu kural, rutinin isteminde geçen "dueAt = bugün + slot saati" ifadesinden önce gelir.
 7. Hata olursa (Buffer reddi, push hatası) o adımı bir kez dene; yine olmazsa diğerlerine devam et ve sonunda raporla.
 
 ## Başlık kuralları

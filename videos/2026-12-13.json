@@ -1,0 +1,51 @@
+[
+ {
+  "format": "ball",
+  "seed": 238237040,
+  "rings": 5,
+  "escape_seconds": 18.6,
+  "bounces": 50,
+  "title_on_screen": "Bu top kurtulabilir mi?",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-13_top.mp4",
+  "duration_seconds": 21.6,
+  "render_seconds": 32
+ },
+ {
+  "format": "race",
+  "seed": 142895129,
+  "winner": "YEŞİL",
+  "second": "MAVİ",
+  "racers": [
+   "SARI",
+   "PEMBE",
+   "YEŞİL",
+   "MAVİ"
+  ],
+  "win_seconds": 16.9,
+  "margin_seconds": 0.89,
+  "title_on_screen": "Hangi renk kazanır?",
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-13_yaris.mp4",
+  "duration_seconds": 20.1,
+  "render_seconds": 14
+ },
+ {
+  "format": "loop",
+  "seed": 252434361,
+  "style": "orbit",
+  "dots": 12,
+  "loop_seconds": 24.0,
+  "title_on_screen": "Sonunda hepsi hizalanıyor",
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-13_dongu.mp4",
+  "duration_seconds": 24.0,
+  "render_seconds": 15
+ }
+]

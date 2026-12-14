@@ -1,0 +1,60 @@
+[
+ {
+  "format": "arena",
+  "seed": 221324851,
+  "fighters": [
+   "MOR",
+   "YEŞİL",
+   "SARI",
+   "KIRMIZI"
+  ],
+  "hp": 6,
+  "winner": "SARI",
+  "end_seconds": 28.9,
+  "title_on_screen": "Arena savaşı başlıyor!",
+  "slot": "12:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-14_arena.mp4",
+  "duration_seconds": 31.9,
+  "render_seconds": 14
+ },
+ {
+  "format": "race",
+  "seed": 100754355,
+  "winner": "YEŞİL",
+  "second": "MAVİ",
+  "racers": [
+   "MOR",
+   "YEŞİL",
+   "MAVİ",
+   "KIRMIZI"
+  ],
+  "win_seconds": 23.0,
+  "margin_seconds": 0.52,
+  "title_on_screen": "Sence kim birinci olur?",
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-14_yaris.mp4",
+  "duration_seconds": 26.2,
+  "render_seconds": 17
+ },
+ {
+  "format": "puzzle",
+  "seed": 204705793,
+  "levels": 3,
+  "grid_sizes": [
+   4,
+   5,
+   6
+  ],
+  "title_on_screen": "Farklı rengi bul!",
+  "duration_seconds": 24.1,
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-14_bulmaca.mp4",
+  "render_seconds": 12
+ }
+]

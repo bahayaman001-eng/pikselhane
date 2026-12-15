@@ -12,11 +12,11 @@ Sahibinin isteği: onay sorulmaz, başlık ve açıklamalar tamamen otomatik yaz
 | Instagram (pikselhanetr, business) | `6b13225a8541f09ecb496fc0` |
 | Saat dilimi | Europe/Istanbul (+03:00) |
 | Paylaşım saatleri | `videos/DATE.json` içindeki her videonun `slot` alanı: 12:00, 17:00, 21:00 |
-| Hangi kanal | `youtube: true` olanlar YouTube'a da gider (12:00 ve 21:00). 17:00 videosu sadece Instagram |
+| Hangi kanal | Instagram'a 3 video. YouTube'a sadece `youtube: true` olan 21:00 videosu gider |
 | Video linki | `https://raw.githubusercontent.com/bahayaman001-eng/pikselhane/main/<file>` |
 
-Buffer ücretsiz plan: kanal başına aynı anda en fazla 10 planlı paylaşım ve YouTube'a günde en fazla 2 paylaşım.
-Bu yüzden YouTube'a günde sadece 2 video gider; sahibi böyle istedi.
+Buffer ücretsiz plan: kanal başına aynı anda en fazla 10 planlı paylaşım ve YouTube'a 24 saatte en fazla 2 paylaşım.
+Her gün aynı saatlerde 2 YouTube videosu bu sınıra takıldığı için sahibi YouTube'a günde 1 video (21:00) istedi.
 
 ## Adımlar
 
@@ -62,6 +62,6 @@ Bu yüzden YouTube'a günde sadece 2 video gider; sahibi böyle istedi.
 - Toplarda arkada iz (takip/trail) efekti YOK. Üreticide yok; yeni format eklenirse de ekleme.
 - Dikey 1080x1920, 30 fps, sesli, 15-35 saniye.
 - Formatlar ve günlük döngü (`gen/make.py`):
-  - 12:00: `ball` (top dönen çemberlerden kaçar) | `arena` (kılıçlı toplar savaşır, son kalan kazanır)
+  - 12:00 (sadece Instagram): `ball` (top dönen çemberlerden kaçar) | `arena` (kılıçlı toplar savaşır, son kalan kazanır)
   - 17:00 (sadece Instagram): `race` (mermer yarışı) | `galton` (yüzlerce bilye numaralı kutulara düşer, en çok dolanı tahmin et)
   - 21:00: `puzzle` (farklı rengi bul, 3 seviye) | `sort` (renk çubukları sesli sıralanır) | `loop` (hipnotik, kusursuz döngü)

@@ -4,7 +4,7 @@ Usage: python3 gen/make.py 2026-12-05            -> the 3 formats picked for tha
 Writes videos/<date>_<name>.mp4 and videos/<date>.json (in posting order with "slot" times), prints the JSON.
 
 Daily rotation (12-day cycle, every combination appears):
-  12:00  A: ball | arena            (YouTube + Instagram)
+  12:00  A: ball | arena            (Instagram only)
   17:00  B: race | galton            (Instagram only)
   21:00  C: puzzle | sort | loop     (YouTube + Instagram)
 """
@@ -16,8 +16,8 @@ MODS = {'ball': ('top', ball), 'arena': ('arena', arena), 'race': ('yaris', race
         'puzzle': ('bulmaca', puzzle), 'sort': ('siralama', sort), 'loop': ('dongu', loop)}
 A, B, C = ['ball', 'arena'], ['race', 'galton'], ['puzzle', 'sort', 'loop']
 SLOTS = ['12:00', '17:00', '21:00']
-# Buffer free plan allows 2 YouTube posts per day: the 17:00 video goes to Instagram only.
-YOUTUBE = [True, False, True]
+# Buffer free plan allows 2 YouTube posts per rolling 24 h; fixed daily times hit that edge, so YouTube gets only the 21:00 video.
+YOUTUBE = [False, False, True]
 
 
 def pick(date):

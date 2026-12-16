@@ -1,0 +1,61 @@
+[
+ {
+  "format": "arena",
+  "seed": 136723858,
+  "fighters": [
+   "KIRMIZI",
+   "MOR",
+   "MAVİ"
+  ],
+  "hp": 6,
+  "winner": "MAVİ",
+  "end_seconds": 15.7,
+  "title_on_screen": "Kim hayatta kalacak?",
+  "slot": "12:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-16_arena.mp4",
+  "duration_seconds": 18.7,
+  "render_seconds": 9
+ },
+ {
+  "format": "galton",
+  "seed": 44458560,
+  "bins": 9,
+  "beads": 237,
+  "winner_bin": 3,
+  "counts": [
+   9,
+   31,
+   41,
+   30,
+   17,
+   26,
+   38,
+   31,
+   14
+  ],
+  "title_on_screen": "Kazanan kutu hangisi?",
+  "end_seconds": 23.1,
+  "slot": "17:00",
+  "youtube": false,
+  "instagram": true,
+  "file": "videos/2026-12-16_bilye.mp4",
+  "duration_seconds": 26.1,
+  "render_seconds": 13
+ },
+ {
+  "format": "loop",
+  "seed": 247807326,
+  "style": "pendulum",
+  "dots": 13,
+  "loop_seconds": 20.0,
+  "title_on_screen": "Kaç kez izledin?",
+  "slot": "21:00",
+  "youtube": true,
+  "instagram": true,
+  "file": "videos/2026-12-16_dongu.mp4",
+  "duration_seconds": 20.0,
+  "render_seconds": 9
+ }
+]
